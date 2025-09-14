@@ -42,7 +42,7 @@ body{
     
 }
 .nav-bar-left{
-    width: 100%;
+    width: 40%;
     display: flex;
     align-items: center;
     justify-content: left;
@@ -58,7 +58,6 @@ body{
     display: flex;
     align-items: end;
     justify-content: space-around;
-    
 }
 .nav-bar-right ul{
     display: flex;
@@ -74,7 +73,7 @@ body{
     text-decoration: none;
     color: #fff;
     font-size: 20px;
-    padding: 2px;
+    padding: 0px;
 }
 .nav-list a:hover{
     background-color: rgb(163, 163, 255);
@@ -131,7 +130,7 @@ p{
 @media only screen and (max-width:751px){
     .nav-bar-left{
         width: 40%;
-        padding-left: 60px;
+        padding-left: 20px;
         font-size: 22px;       
     }
     .nav-list a:hover{
@@ -139,29 +138,30 @@ p{
     
     }
     .container{
-        display: flex;
-
-        padding-right: 60px;
-        padding-left: 60px;
         padding-top: 50px;
+        padding-left: 50px;
+        padding-right: 50px;
     }
     .info{
-        width: 80%;
-        margin-left: 65px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
     }
     .info-text{
-        width: 100%;        
+        width: 100%;       
     }
-    
+    .info-text h1{
+        width: 100%;
+        font-size: 30px;
+    }
     .info-text p{
-        justify-content: center;
-        padding: 0px;
+        margin-left: 0px;
+        width: 100%;
     }
     .box-design{
-        width: 90%;
-        margin-left: 45px;
+        width: 100%;
         margin-top: 50px;
-        
     }
     .flex-info-container{
         padding-top: 30px;
@@ -171,5 +171,9 @@ p{
         margin: 25px;
         align-items: center;
     }
-    .flex-items{margin: 5px;}
+    .flex-items{
+    margin-left: 10px;
+       width: 55%; 
+    }
+
 }
