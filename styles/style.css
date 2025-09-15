@@ -9,37 +9,8 @@ body{
 .nav-bar{
     display: flex;
     align-items: center;
-    justify-content:center;
-    background: rgb(135, 135, 233);
-}
-.container{
-    display: flex;
-    background: rgb(66, 66, 241);
-    align-items: center;
     justify-content: space-between;
-    padding-right: 150px;
-    padding-top: 50px;
-    padding-bottom: 50px;
-    flex-wrap: wrap;
-}
-.info{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-   flex-wrap: wrap;
-   width: 50%;
-}
-.flex-items{
-    margin: 10px;
-    border:10px solid rgb(135, 135, 233);
-    border-radius: 5px;
-    width: 80px;
-    height: 80px;
-    color: #fff;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    
+    background:#3474e6 ;
 }
 .nav-bar-left{
     width: 40%;
@@ -79,9 +50,35 @@ body{
     background-color: rgb(163, 163, 255);
 
 }
+.container{
+    display: flex;
+    background:  #0151cc;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.info{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   flex-wrap: wrap;
+   width: 50%;
+}
+
 .box-design{
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+.img-cont{
+    width: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+img{
+    width: 100%;
 }
 .info-text{
     width: 80%;
@@ -93,7 +90,7 @@ h1{
     align-items: center;
     justify-content: center;
 }
-p{
+.info-text p{
     line-height: 2;
 }
 .flex-info-container{
@@ -127,7 +124,7 @@ p{
     margin-top: 5px;
     padding: 20px;
 }
-@media only screen and (max-width:751px){
+@media only screen and (max-width:768px){
     .nav-bar-left{
         width: 40%;
         padding-left: 20px;
@@ -138,9 +135,13 @@ p{
     
     }
     .container{
-        padding-top: 50px;
-        padding-left: 50px;
-        padding-right: 50px;
+        padding-top: 20px;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+    .img-cont{
+        width: 600px;
     }
     .info{
         width: 100%;
@@ -149,31 +150,27 @@ p{
         justify-content: center;
     }
     .info-text{
-        width: 100%;       
+        width: 80%;       
     }
     .info-text h1{
         width: 100%;
         font-size: 30px;
     }
     .info-text p{
-        margin-left: 0px;
+        padding:20px 20px 20px 20px;
         width: 100%;
     }
     .box-design{
         width: 100%;
         margin-top: 50px;
+        padding-right: 80px;
+        padding-left: 80px;
     }
-    .flex-info-container{
-        padding-top: 30px;
-    }
+    
     .flex-info{
-        width: 400px;
-        margin: 25px;
+        width: 500px;
         align-items: center;
     }
-    .flex-items{
-    margin-left: 10px;
-       width: 55%; 
-    }
+    
 
 }
